@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Base Sites — Sites modernos para clínicas e negócios locais</title>
+  <meta name="description" content="Base Sites: criação de sites modernos, rápidos no celular e focados em agendamentos para clínicas e negócios locais. Por Victor Siqueira." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
+      --accent-soft: #eff6ff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: min(1080px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 250, 249, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--ink);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s, background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff !important;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { border-color: #cbd5e1; }
+    .btn-sm { padding: 0.5rem 0.95rem; font-size: 0.86rem; }
+
+    /* Hero */
+    .hero {
+      padding: 5.5rem 0 4.5rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.15rem, 4vw, 3.25rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 1.15rem;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 1.85rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .hero-note {
+      margin-top: 1.1rem;
+      font-size: 0.84rem;
+      color: var(--subtle);
+    }
+
+    /* Visual Mockup */
+    .mockup {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 22px 45px -24px rgba(15, 23, 42, 0.18);
+    }
+    .mockup-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.7rem 0.95rem;
+      background: #f1f5f9;
+      border-bottom: 1px solid var(--border);
+    }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #cbd5e1; }
+    .mockup-url {
+      margin-left: 0.5rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.72rem;
+      color: var(--subtle);
+      padding: 0.18rem 0.6rem;
+      flex: 1;
+    }
+    .mockup-body {
+      padding: 1.5rem;
+      display: grid;
+      gap: 1rem;
+    }
+    .m-pill { width: 110px; height: 10px; border-radius: 999px; background: #dbeafe; }
+    .m-title { height: 22px; border-radius: 6px; background: #0f172a; width: 88%; }
+    .m-title.short { width: 62%; margin-top: -0.45rem; }
+    .m-line { height: 10px; border-radius: 999px; background: #e2e8f0; width: 94%; }
+    .m-line.s { width: 72%; }
+    .m-cta {
+      width: 150px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--accent);
+      margin-top: 0.25rem;
+    }
+    .m-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+    .m-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.7rem;
+      height: 68px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .m-bar { height: 8px; border-radius: 4px; background: #cbd5e1; width: 70%; }
+    .m-bar.accent { background: #93c5fd; width: 45%; }
+
+    /* Sections */
+    section { padding: 4.25rem 0; }
+    .section-head {
+      max-width: 620px;
+      margin-bottom: 2.25rem;
+    }
+    .section-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      letter-spacing: -0.025em;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 0.6rem;
+    }
+    .section-desc { color: var(--muted); font-size: 1rem; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+    }
+    .card-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.86rem;
+      margin-bottom: 0.9rem;
+    }
+    .card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+
+    .alt-bg {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--ink);
+      color: #fff;
+      border-radius: 18px;
+      padding: 3rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .cta-box h2 { color: #fff; margin-bottom: 0.5rem; }
+    .cta-box p { color: #cbd5e1; max-width: 520px; font-size: 0.98rem; }
+    .cta-box .btn-primary {
+      background: #fff;
+      color: var(--ink) !important;
+      white-space: nowrap;
+    }
+    .cta-box .btn-primary:hover { background: #e2e8f0; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.25rem 0;
+      color: var(--subtle);
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .footer-meta strong { color: var(--ink); }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding: 3.5rem 0 2.75rem; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .cta-box { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; }
+      .nav-links a:not(.btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-mark">B</span>
+        <span>Base Sites</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#servicos">O que fazemos</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#contato" class="btn btn-primary btn-sm">Falar com Victor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <span class="eyebrow">Desenvolvimento web sob medida</span>
+        <h1>Sites modernos que transformam visitas em agendamentos.</h1>
+        <p class="lead">
+          Criamos sites rápidos, claros e confiáveis para clínicas e negócios locais — desenhados para passar autoridade logo nos primeiros segundos e levar o cliente direto para o WhatsApp.
+        </p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-primary">Quero conversar sobre meu site</a>
+          <a href="#processo" class="btn btn-outline">Ver como funciona</a>
+        </div>
+        <p class="hero-note">Atendimento direto com Victor Siqueira · Sem fidelidade ou burocracia.</p>
+      </div>
+
+      <div class="mockup" aria-hidden="true">
+        <div class="mockup-bar">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="mockup-url">suaclinica.com.br</span>
+        </div>
+        <div class="mockup-body">
+          <div class="m-pill"></div>
+          <div class="m-title"></div>
+          <div class="m-title short"></div>
+          <div class="m-line"></div>
+          <div class="m-line s"></div>
+          <div class="m-cta"></div>
+          <div class="m-cards">
+            <div class="m-card"><div class="m-bar accent"></div><div class="m-bar"></div></div>
+            <div class="m-card"><div class="m-bar accent"></div><div class="m-bar"></div></div>
+            <div class="m-card"><div class="m-bar accent"></div><div class="m-bar"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">O que fazemos</div>
+          <h2>O site é a primeira porta de entrada do seu cliente.</h2>
+          <p class="section-desc">
+            Não fazemos páginas genéricas. Estruturamos cada projeto para valorizar os diferenciais reais do seu negócio e facilitar o contato.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">01</div>
+            <h3>Visual limpo e de autoridade</h3>
+            <p>Identidade adaptada à sua marca, com fotos e informações reais — sem cara de template pronto ou poluição visual.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">02</div>
+            <h3>Rápido no celular</h3>
+            <p>A maioria das buscas locais acontece pelo smartphone. Entregamos páginas leves, responsivas e fáceis de navegar.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">03</div>
+            <h3>Caminho direto ao agendamento</h3>
+            <p>Botões de ação claros, integração com WhatsApp, localização no Google Maps e SEO técnico bem configurado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Como funciona</div>
+          <h2>Você vê o resultado antes de decidir.</h2>
+          <p class="section-desc">
+            Um processo simples, transparente e sem compromisso inicial.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-num">1</div>
+            <h3>Diagnóstico do site atual</h3>
+            <p>Analisamos experiência do usuário, velocidade, estrutura no celular e pontos que podem estar freando contatos.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">2</div>
+            <h3>Protótipo da nova Home</h3>
+            <p>Montamos uma prévia real com os dados e a identidade do seu negócio para você avaliar com calma.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">3</div>
+            <h3>Aprovação e publicação</h3>
+            <p>Se fizer sentido, finalizamos o site completo, ajustamos cada detalhe e colocamos no ar no seu domínio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Pronto para modernizar a presença digital da sua empresa?</h2>
+            <p>Envie uma mensagem para conversar sobre a avaliação do seu site atual ou revisar uma prévia já preparada.</p>
+          </div>
+          <a href="mailto:contato@basesites.com.br" class="btn btn-primary">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <strong>Victor Siqueira — Base Sites</strong> · Sites modernos para clínicas e negócios locais
+      </div>
+      <div>© 2026 Base Sites · Todos os direitos reservados</div>
+    </div>
+  </footer>
+</body>
+</html>

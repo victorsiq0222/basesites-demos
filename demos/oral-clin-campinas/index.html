@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oral Clin Campinas — Odontologia Moderna e Humanizada</title>
+  <meta name="description" content="Clínica odontológica em Campinas especializada em ortodontia, implantes, próteses, endodontia e clareamento com atendimento humanizado." />
+  <style>
+    :root {
+      --primary: #0b3c5d;
+      --accent: #0d9488;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; gap: 1rem; }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--primary); }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.75rem 1.35rem;
+      border-radius: 10px;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.9; }
+    .hero { padding: 4.5rem 0 3.5rem; }
+    .badge {
+      display: inline-block;
+      background: color-mix(in srgb, var(--accent) 14%, white);
+      color: var(--primary);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.15;
+      color: var(--primary);
+      max-width: 780px;
+      margin-bottom: 1.1rem;
+    }
+    .subtitle { font-size: 1.125rem; color: var(--muted); max-width: 640px; margin-bottom: 2rem; }
+    .section { padding: 3rem 0; }
+    .section-title { font-size: 1.6rem; color: var(--primary); margin-bottom: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; }
+    .card h3 { color: var(--primary); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .cta-box {
+      background: var(--primary);
+      color: #fff;
+      border-radius: 18px;
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .cta-box p { opacity: 0.9; max-width: 560px; }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Oral Clin Campinas</div>
+      <a class="btn" href="https://wa.me/5519999811534" target="_blank">Agendar Avaliação</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <span class="badge">Campinas - SP • Clínica Odontológica</span>
+      <h1>Odontologia moderna e atendimento humanizado para o seu sorriso em Campinas.</h1>
+      <p class="subtitle">Especialistas em ortodontia, implantes, próteses dentais, endodontia e clareamento reunidos em um só lugar para cuidar da sua saúde bucal com atenção em cada etapa.</p>
+      <a class="btn" href="https://wa.me/5519999811534" target="_blank">Agendar avaliação pelo WhatsApp</a>
+    </section>
+
+    <section class="container section">
+      <h2 class="section-title">Tratamentos realizados na Oral Clin Campinas</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Ortodontia & Clareamento</h3>
+          <p>Alinhamento dentário e protocolos estéticos seguros para valorizar a harmonia do seu sorriso.</p>
+        </div>
+        <div class="card">
+          <h3>Implantes & Próteses Dentais</h3>
+          <p>Reabilitação funcional e estética com planejamento cuidadoso para devolver conforto ao mastigar e sorrir.</p>
+        </div>
+        <div class="card">
+          <h3>Clínica Geral & Endodontia</h3>
+          <p>Prevenção, diagnóstico completo e tratamento de canal com foco em conforto e tranquilidade.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="cta-box">
+        <div>
+          <h2>Pronto para cuidar do seu sorriso?</h2>
+          <p>Fale diretamente com nossa equipe em Campinas pelo WhatsApp e escolha o melhor horário para sua avaliação.</p>
+        </div>
+        <a class="btn" href="https://wa.me/5519999811534" target="_blank">Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Protótipo demonstrativo personalizado • Oral Clin Campinas (Campinas - SP)
+  </footer>
+
+<div style="background:#0f172a;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;font-size:12px;text-align:center;padding:10px 16px;letter-spacing:0.01em;">
+  Protótipo demonstrativo criado por <strong style="color:#fff;">Victor Siqueira — Base Sites</strong> · Uso exclusivo para avaliação
+</div>
+
+</body>
+</html>
