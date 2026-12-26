@@ -1,0 +1,3681 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>CENOFT — Centro Oftálmico Tarcízio Dias | João Pessoa - PB</title>
+  <meta name="description" content="Centro oftalmológico em João Pessoa desde 1984. Consultas, exames diagnósticos, cirurgias oculares (catarata, retina, córnea, refrativa e glaucoma) e residência médica credenciada pelo MEC." />
+  <meta property="og:title" content="CENOFT — Centro Oftálmico Tarcízio Dias | João Pessoa - PB" />
+  <meta property="og:description" content="Referência em saúde ocular, exames e cirurgias oftalmológicas em João Pessoa desde 1984. Agende sua consulta pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E2F4F'/%3E%3Cpath d='M5 16c3.2-5.2 7-7.8 11-7.8s7.8 2.6 11 7.8c-3.2 5.2-7 7.8-11 7.8S8.2 21.2 5 16Z' stroke='%23FAF8F5' stroke-width='1.9' fill='none'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23B4834B'/%3E%3Ccircle cx='16' cy='16' r='1.8' fill='%23FAF8F5'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FAF8F5;
+      --bg-white: #FFFFFF;
+      --bg-sand: #F2ECE3;
+      --bg-sky: #E8F5FB;
+      --bg-sky-deep: #D5EBF5;
+      --navy: #0E2F4F;
+      --navy-mid: #1B4268;
+      --ink: #1B2C3D;
+      --muted: #586979;
+      --muted-soft: #788896;
+      --gold: #B4834B;
+      --gold-deep: #966B3A;
+      --gold-soft: #DEC4A3;
+      --gold-bg: rgba(180, 131, 75, 0.11);
+      --wa: #1FA855;
+      --wa-hover: #178D46;
+      --border: rgba(14, 47, 79, 0.09);
+      --border-strong: rgba(14, 47, 79, 0.16);
+      --shadow-sm: 0 10px 30px -16px rgba(14, 47, 79, 0.12);
+      --shadow-md: 0 22px 54px -22px rgba(14, 47, 79, 0.16);
+      --shadow-lg: 0 32px 76px -26px rgba(14, 47, 79, 0.2);
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --container: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-cream);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html.lenis, html.lenis body {
+      height: auto;
+    }
+
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Progress bar */
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--gold) 0%, var(--navy) 100%);
+      z-index: 120;
+      pointer-events: none;
+    }
+
+    /* Always visible by default so no section is ever trapped at opacity: 0 */
+    .reveal {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(14, 47, 79, 0.06);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom-color: rgba(14, 47, 79, 0.1);
+      box-shadow: 0 8px 30px -22px rgba(14, 47, 79, 0.25);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      height: 82px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.02;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--navy);
+    }
+
+    .brand-sub {
+      font-size: 0.61rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--navy);
+      letter-spacing: 0.01em;
+      transition: color 0.25s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover {
+      color: var(--gold);
+    }
+
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 0.93rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      border-radius: 999px;
+      padding: 13px 24px;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: #FFFFFF;
+      box-shadow: 0 12px 26px -12px rgba(31, 168, 85, 0.55);
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px -12px rgba(31, 168, 85, 0.65);
+    }
+
+    .btn-wa-sm {
+      padding: 10px 18px;
+      font-size: 0.87rem;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--navy);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      padding: 12px 4px;
+      color: var(--navy);
+      font-weight: 500;
+      border-radius: 0;
+      border-bottom: 1.5px solid rgba(180, 131, 75, 0.55);
+    }
+
+    .btn-ghost:hover {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+      transform: translateX(3px);
+    }
+
+    /* Mobile menu button */
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--navy);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(14, 47, 79, 0.28);
+      backdrop-filter: blur(4px);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .mobile-panel {
+      width: min(320px, 88vw);
+      height: 100%;
+      background: var(--bg-white);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: -20px 0 50px rgba(14, 47, 79, 0.16);
+    }
+
+    .mobile-panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+
+    .mobile-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+    }
+
+    .mobile-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mobile-nav a {
+      padding: 12px 4px;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--navy);
+      border-bottom: 1px solid rgba(14, 47, 79, 0.05);
+    }
+
+    .mobile-footer {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Section typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2.15rem, 3.8vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--navy);
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      font-size: 1.03rem;
+      line-height: 1.62;
+      color: var(--muted);
+      max-width: 560px;
+      margin-top: 14px;
+    }
+
+    .section-head {
+      margin-bottom: 52px;
+    }
+
+    .section-head.split {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .section-head.center {
+      text-align: center;
+      max-width: 680px;
+      margin-inline: auto;
+    }
+
+    .section-head.center .eyebrow::after {
+      content: "";
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    .section-head.center .section-lead {
+      margin-inline: auto;
+    }
+
+    /* Subtle 3D tilt (EXCLUSIVELY on team specialist cards) */
+    .perspective-stage {
+      perspective: 1200px;
+    }
+
+    .tilt-card {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.35s ease;
+      will-change: transform;
+    }
+
+    .tilt-card.tilting {
+      transition: transform 0.08s ease-out, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .tilt-sheen {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.58), transparent 65%);
+      transition: opacity 0.35s ease;
+      z-index: 4;
+    }
+
+    .tilt-card:hover .tilt-sheen {
+      opacity: 1;
+    }
+
+    /* Full-viewport transition layers for Hero 3D Eye storytelling */
+    .scene-portal-veil {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 25;
+      opacity: 0;
+      visibility: hidden;
+      background: radial-gradient(62% 58% at 50% 48%, rgba(255, 255, 255, 0.94) 0%, rgba(232, 245, 251, 0.52) 48%, rgba(255, 255, 255, 0) 78%);
+      will-change: opacity;
+    }
+
+    .eye-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 30;
+      opacity: 0;
+      visibility: hidden;
+      will-change: opacity;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      z-index: 1;
+      padding: 52px 0 72px;
+      background:
+        radial-gradient(560px 420px at 74% 26%, rgba(232, 245, 251, 0.92) 0%, rgba(250, 248, 245, 0) 72%),
+        linear-gradient(180deg, #FAF8F5 0%, #FAF8F5 86%, #FFFFFF 100%);
+      overflow-x: clip;
+      overflow-y: visible;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+      align-items: start;
+      gap: 48px;
+    }
+
+    .hero-copy {
+      padding-top: 24px;
+    }
+
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+      box-shadow: 0 6px 18px -12px rgba(14, 47, 79, 0.14);
+      margin-bottom: 22px;
+    }
+
+    .location-pill .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(2.65rem, 4.7vw, 4.05rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 20px;
+      text-wrap: balance;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold);
+    }
+
+    .hero-sub {
+      font-size: 1.06rem;
+      line-height: 1.62;
+      color: var(--muted);
+      max-width: 490px;
+      margin-bottom: 30px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px 26px;
+      margin-bottom: 34px;
+    }
+
+    .hero-trust {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 18px;
+      border-radius: 14px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .hero-trust-badge strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .hero-trust-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* Hero right column: sculpted 3D optical eye + layered institutional stage */
+    .hero-visual-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 0 12px 14px 12px;
+    }
+
+    .hero-eye-zone {
+      position: relative;
+      height: 276px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-eye-zone::before {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(213, 235, 245, 0.72) 0%, rgba(232, 245, 251, 0.42) 44%, rgba(250, 248, 245, 0) 74%);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.9;
+      transform: scale(1);
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+    }
+
+    .hero-eye-zone.is-hovered::before {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+
+    .hero-eye-trigger {
+      position: relative;
+      z-index: 2;
+      width: min(340px, 100%);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 28px;
+      cursor: pointer;
+      color: var(--muted);
+      transition: color 0.25s ease;
+    }
+
+    .hero-eye-trigger:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 6px;
+    }
+
+    .hero-eye-svg-wrap {
+      width: 196px;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.45s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      filter: drop-shadow(0 18px 28px rgba(14, 47, 79, 0.14));
+    }
+
+    .hero-eye-zone.is-3d .hero-eye-svg-wrap {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .hero-eye-zone:not(.is-3d) .hero-eye-trigger:hover .hero-eye-svg-wrap {
+      transform: translateY(-6px) scale(1.03);
+    }
+
+    .hero-eye-shadow {
+      position: absolute;
+      bottom: 34px;
+      left: 50%;
+      width: 118px;
+      height: 20px;
+      border-radius: 50%;
+      transform: translateX(-50%) scale(1);
+      background: radial-gradient(ellipse at center, rgba(14, 47, 79, 0.16) 0%, rgba(14, 47, 79, 0.05) 52%, rgba(14, 47, 79, 0) 78%);
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+
+    .hero-eye-zone.is-3d .hero-eye-shadow {
+      opacity: 0 !important;
+    }
+
+    .hero-eye-hint {
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--muted-soft);
+      white-space: nowrap;
+      pointer-events: none;
+      transition: color 0.25s ease, opacity 0.3s ease;
+    }
+
+    .hero-eye-hint svg {
+      width: 13px;
+      height: 13px;
+      color: var(--gold);
+      transition: transform 0.25s ease;
+    }
+
+    .hero-eye-trigger:hover .hero-eye-hint {
+      color: var(--navy);
+    }
+
+    .hero-eye-trigger:hover .hero-eye-hint svg {
+      transform: translateY(2px);
+    }
+
+    .hero-stage {
+      position: relative;
+    }
+
+    .hero-depth-sky {
+      position: absolute;
+      top: -14px;
+      right: -12px;
+      width: 68%;
+      height: 82%;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, var(--bg-sky) 0%, var(--bg-sky-deep) 100%);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-depth-frame {
+      position: absolute;
+      bottom: 10px;
+      left: -12px;
+      width: 56%;
+      height: 62%;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid rgba(180, 131, 75, 0.38);
+      background: rgba(242, 236, 227, 0.45);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-photo-card {
+      position: relative;
+      z-index: 2;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #DFD4C8;
+      border: 6px solid #FFFFFF;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 16 / 9;
+    }
+
+    .hero-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-photo-fallback {
+      display: none;
+      position: absolute;
+      inset: 0;
+      padding: 32px 34px 44px;
+      background: linear-gradient(145deg, #FFFFFF 0%, #F5F1EA 58%, #E8F5FB 100%);
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .has-img-fallback.img-failed img {
+      display: none;
+    }
+
+    .has-img-fallback.img-failed .hero-photo-fallback,
+    .has-img-fallback.img-failed .cta-media-fallback {
+      display: flex;
+    }
+
+    .has-img-fallback.img-failed .avatar-monogram-fallback {
+      display: flex;
+    }
+
+    .fallback-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .fallback-title {
+      font-family: var(--serif);
+      font-size: clamp(1.55rem, 2.3vw, 2.1rem);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--navy);
+    }
+
+    .fallback-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .hero-floats-bar {
+      position: relative;
+      z-index: 6;
+      margin: -22px 8px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-float-exp {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 7px 14px;
+      box-shadow: var(--shadow-md);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .hero-float-exp .num {
+      font-family: var(--serif);
+      font-size: 1.58rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--navy);
+    }
+
+    .hero-float-exp .label {
+      font-size: 0.69rem;
+      line-height: 1.18;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .hero-float-cro {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      box-shadow: var(--shadow-md);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Trust strip below Hero */
+    .hero-strip {
+      margin-top: 56px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .strip-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .strip-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .strip-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .strip-item strong {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .strip-item span {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .strip-item a {
+      color: var(--gold-deep);
+      font-weight: 600;
+    }
+
+    .strip-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* ================= TREATMENTS / ESPECIALIDADES ================= */
+    .treatments {
+      position: relative;
+      z-index: 1;
+      padding: 96px 0;
+      background: var(--bg-white);
+    }
+
+    .treatments-grid-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+      margin-bottom: 26px;
+    }
+
+    .treatments-grid-bottom {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 26px;
+    }
+
+    .treatment-card {
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 30px 28px 26px;
+      border-radius: var(--radius-md);
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+    }
+
+    .treatment-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(180, 131, 75, 0.35);
+      box-shadow: var(--shadow-md);
+    }
+
+    .treatment-card.featured {
+      background: linear-gradient(155deg, #F0F8FC 0%, #E8F5FB 100%);
+      border-color: rgba(14, 47, 79, 0.12);
+    }
+
+    .treatment-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .t-num {
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    .t-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+
+    .t-visual {
+      height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .t-visual-icon {
+      width: 66px;
+      height: 66px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 24px -14px rgba(14, 47, 79, 0.16);
+    }
+
+    .t-visual-icon svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .t-title {
+      font-family: var(--serif);
+      font-size: 1.78rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .t-desc {
+      font-size: 0.95rem;
+      line-height: 1.58;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .t-link {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: color 0.25s ease, gap 0.25s ease;
+    }
+
+    .t-link svg {
+      width: 16px;
+      height: 16px;
+      color: var(--gold);
+      transition: transform 0.25s ease;
+    }
+
+    .treatment-card:hover .t-link {
+      color: var(--gold);
+    }
+
+    .treatment-card:hover .t-link svg {
+      transform: translateX(4px);
+    }
+
+    .treatment-card.horizontal {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 22px;
+      padding: 28px 30px;
+      background: #FFFFFF;
+    }
+
+    .treatment-card.horizontal .t-visual-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      background: var(--bg-cream);
+      flex-shrink: 0;
+    }
+
+    .treatment-card.horizontal .t-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .treatment-card.horizontal .t-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .treatment-card.horizontal .t-title {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .treatment-card.horizontal .t-desc {
+      margin-bottom: 14px;
+      font-size: 0.93rem;
+    }
+
+    /* Compact Diagnostic Exams Strip */
+    .exams-panel {
+      margin-top: 32px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+    }
+
+    .exams-panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .exams-panel-head h3 {
+      font-family: var(--serif);
+      font-size: 1.42rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .exams-panel-head span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .exam-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .exam-chip {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--navy);
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+    }
+
+    /* ================= TEAM / AUTHORITY ================= */
+    .team {
+      padding: 100px 0;
+      background: var(--bg-cream);
+      position: relative;
+    }
+
+    /* Featured Founder Slot */
+    .founder-slot {
+      position: relative;
+      padding: 16px 16px 0 0;
+      margin-bottom: 36px;
+    }
+
+    .founder-back-block {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 58%;
+      height: 80%;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, var(--bg-sky) 0%, var(--bg-sky-deep) 100%);
+      z-index: 0;
+      pointer-events: none;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .founder-slot:hover .founder-back-block {
+      transform: translate3d(5px, -5px, 0);
+    }
+
+    .founder-card {
+      position: relative;
+      z-index: 2;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px 36px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .founder-monogram {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      background: linear-gradient(145deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 18px 34px -14px rgba(14, 47, 79, 0.45);
+      transform: translateZ(24px);
+    }
+
+    .founder-monogram span {
+      font-family: var(--serif);
+      font-size: 2.3rem;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: 0.04em;
+    }
+
+    .founder-monogram small {
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-top: 6px;
+    }
+
+    .founder-body {
+      transform: translateZ(16px);
+    }
+
+    .founder-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .badge-founder {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      background: var(--gold-bg);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .crm-pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      color: var(--navy);
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .founder-name {
+      font-family: var(--serif);
+      font-size: 2.2rem;
+      font-weight: 600;
+      line-height: 1.08;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .founder-creds {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .founder-areas {
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    /* 3x2 Specialists Grid */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      margin-bottom: 52px;
+    }
+
+    .doctor-slot {
+      position: relative;
+      perspective: 1200px;
+      padding: 12px 12px 0 0;
+    }
+
+    .doctor-back-block {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 78%;
+      height: 70%;
+      border-radius: var(--radius-md);
+      z-index: 0;
+      pointer-events: none;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .doctor-slot.sky .doctor-back-block {
+      background: linear-gradient(155deg, var(--bg-sky) 0%, var(--bg-sky-deep) 100%);
+    }
+
+    .doctor-slot.sand .doctor-back-block {
+      background: linear-gradient(155deg, #F0E7D9 0%, #E7DAC5 100%);
+      border: 1px solid rgba(180, 131, 75, 0.28);
+    }
+
+    .doctor-slot:hover .doctor-back-block {
+      transform: translate3d(5px, -5px, 0);
+    }
+
+    .doctor-card {
+      position: relative;
+      z-index: 2;
+      background: var(--bg-white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      padding: 26px 24px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .doctor-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: rgba(180, 131, 75, 0.35);
+    }
+
+    .doctor-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      transform: translateZ(20px);
+    }
+
+    .doctor-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, var(--bg-cream) 0%, var(--bg-sand) 100%);
+      border: 1px solid rgba(180, 131, 75, 0.26);
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .doctor-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+    }
+
+    .avatar-initials {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.03em;
+    }
+
+    .avatar-monogram-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .doctor-name {
+      font-family: var(--serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .doctor-bio {
+      font-size: 0.87rem;
+      line-height: 1.52;
+      color: var(--muted);
+      margin-bottom: 10px;
+      transform: translateZ(12px);
+    }
+
+    .doctor-areas {
+      font-size: 0.85rem;
+      line-height: 1.48;
+      color: var(--ink);
+      margin-bottom: 18px;
+      flex: 1;
+      transform: translateZ(12px);
+    }
+
+    .doctor-action {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: color 0.25s ease;
+    }
+
+    .doctor-action svg {
+      width: 16px;
+      height: 16px;
+      color: var(--wa);
+      transition: transform 0.25s ease;
+    }
+
+    .doctor-action:hover {
+      color: var(--wa);
+    }
+
+    .doctor-action:hover svg {
+      transform: translateX(4px);
+    }
+
+    .team-note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      text-align: center;
+      margin: -28px 0 44px;
+    }
+
+    /* Authority stats bar (canonical white card + gold hairlines) */
+    .stats-bar {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 36px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .stat-item {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .stat-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, var(--gold) 0%, var(--gold-soft) 100%);
+    }
+
+    .stat-value {
+      font-family: var(--serif);
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Convênios card */
+    .insurers-box {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .insurers-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .insurers-head h3 {
+      font-family: var(--serif);
+      font-size: 1.58rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .insurers-head p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .insurers-cta {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      border-bottom: 1px solid rgba(180, 131, 75, 0.5);
+      padding-bottom: 2px;
+    }
+
+    .insurers-cta:hover {
+      color: var(--navy);
+      border-bottom-color: var(--navy);
+    }
+
+    .insurers-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .insurer-pill {
+      font-size: 0.81rem;
+      font-weight: 500;
+      color: var(--navy);
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+    }
+
+    .insurer-pill.more {
+      background: var(--gold-bg);
+      border-color: rgba(180, 131, 75, 0.3);
+      color: var(--gold-deep);
+      font-weight: 600;
+    }
+
+    /* ================= HOW IT WORKS ================= */
+    .steps {
+      padding: 96px 0;
+      background: var(--bg-white);
+    }
+
+    .steps-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+      margin-bottom: 64px;
+    }
+
+    .steps-grid::before {
+      content: "";
+      position: absolute;
+      top: 34px;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(180, 131, 75, 0.12), rgba(180, 131, 75, 0.5), rgba(180, 131, 75, 0.12));
+      z-index: 0;
+    }
+
+    .step-card {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 0 16px;
+    }
+
+    .step-circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      margin: 0 auto 22px;
+      background: var(--bg-cream);
+      border: 1.5px solid var(--gold-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--navy);
+      box-shadow: 0 0 0 10px #FFFFFF;
+    }
+
+    .step-card h3 {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      line-height: 1.58;
+      max-width: 280px;
+      margin-inline: auto;
+    }
+
+    /* Canonical light editorial CTA band */
+    .cta-band {
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(125deg, var(--bg-cream) 0%, #F1ECE3 68%, #E8F5FB 100%);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cta-band-copy {
+      padding: 40px 48px 36px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) auto;
+      align-items: center;
+      gap: 24px 40px;
+    }
+
+    .cta-band-text {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta-band-copy h3 {
+      font-family: var(--serif);
+      font-size: clamp(1.85rem, 2.9vw, 2.45rem);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--navy);
+    }
+
+    .cta-band-copy p {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    .cta-band-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .cta-band-media {
+      position: relative;
+      width: 100%;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 62%, #244F78 100%);
+      overflow: hidden;
+    }
+
+    .cta-media-panel {
+      display: flex;
+      padding: 34px 48px;
+      color: #FFFFFF;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .cta-media-panel small {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+
+    .cta-media-panel strong {
+      font-family: var(--serif);
+      font-size: clamp(1.5rem, 2.2vw, 2.05rem);
+      font-weight: 600;
+      line-height: 1.16;
+      max-width: 720px;
+    }
+
+    .cta-media-panel p {
+      font-size: 0.91rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* ================= LOCATION 50/50 ================= */
+    .location {
+      padding: 96px 0 100px;
+      background: var(--bg-cream);
+    }
+
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 52px;
+      align-items: center;
+    }
+
+    .location-list {
+      margin: 28px 0 32px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .loc-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .loc-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .loc-icon svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .loc-item small {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted-soft);
+      margin-bottom: 2px;
+    }
+
+    .loc-item strong,
+    .loc-item a {
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+
+    .loc-item a:hover {
+      color: var(--gold);
+    }
+
+    .location-ctas {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .map-slot {
+      position: relative;
+      padding: 16px 0 0 16px;
+    }
+
+    .map-back-block {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 68%;
+      height: 70%;
+      border-radius: var(--radius-lg);
+      background: var(--bg-sky);
+      border: 1px solid rgba(14, 47, 79, 0.08);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .map-frame {
+      position: relative;
+      z-index: 2;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: #E8F5FB;
+      border: 6px solid #FFFFFF;
+      box-shadow: var(--shadow-lg);
+      height: 410px;
+    }
+
+    .map-frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 398px;
+      border: 0;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.84);
+      padding: 64px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr 1.1fr;
+      gap: 48px;
+      padding-bottom: 42px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand .brand-name {
+      color: #FFFFFF;
+    }
+
+    .footer-brand .brand-sub {
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .footer-about {
+      font-size: 0.92rem;
+      line-height: 1.62;
+      color: rgba(255, 255, 255, 0.72);
+      max-width: 340px;
+    }
+
+    .footer-heading {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 16px;
+    }
+
+    .footer-links,
+    .footer-contact-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.91rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .footer-links a:hover,
+    .footer-contact-list a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 95;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 14px 32px -8px rgba(31, 168, 85, 0.65);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .wa-float::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px solid rgba(31, 168, 85, 0.55);
+      animation: waPulse 2.8s ease-out infinite;
+      pointer-events: none;
+    }
+
+    .wa-float:hover {
+      background: var(--wa-hover);
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 18px 36px -8px rgba(31, 168, 85, 0.75);
+    }
+
+    .wa-float svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .wa-tooltip {
+      position: absolute;
+      right: 68px;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(8px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      box-shadow: 0 8px 20px rgba(14, 47, 79, 0.22);
+    }
+
+    .wa-float:hover .wa-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @keyframes waPulse {
+      0% { transform: scale(1); opacity: 0.7; }
+      75% { transform: scale(1.42); opacity: 0; }
+      100% { transform: scale(1.42); opacity: 0; }
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1040px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-copy {
+        max-width: 640px;
+        padding-top: 0;
+      }
+
+      .hero-visual-wrap {
+        max-width: 680px;
+        padding: 0 12px 10px 12px;
+      }
+
+      .treatments-grid-top,
+      .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .founder-card {
+        grid-template-columns: auto minmax(0, 1fr);
+      }
+
+      .founder-cta-wrap {
+        grid-column: 1 / -1;
+      }
+
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cta-band-copy {
+        grid-template-columns: 1fr;
+        padding: 36px 32px 30px;
+      }
+
+      .location-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .nav-links,
+      .header-actions .btn {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-inner {
+        height: 74px;
+      }
+
+      .brand-name {
+        font-size: 1.3rem;
+      }
+
+      .hero {
+        padding: 34px 0 56px;
+      }
+
+      .hero-strip {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 36px;
+      }
+
+      .eye-canvas,
+      .scene-portal-veil {
+        display: none !important;
+      }
+
+      .hero-eye-zone {
+        height: 204px;
+      }
+
+      .hero-eye-zone::before {
+        width: 210px;
+        height: 210px;
+      }
+
+      .hero-eye-zone.is-3d .hero-eye-svg-wrap {
+        opacity: 1;
+      }
+
+      .hero-eye-svg-wrap {
+        width: 146px;
+        height: 146px;
+      }
+
+      .hero-eye-shadow {
+        bottom: 24px;
+        width: 84px;
+        height: 13px;
+      }
+
+      .hero-depth-frame {
+        display: none;
+      }
+
+      .hero-floats-bar {
+        margin: 14px 0 0;
+        justify-content: flex-start;
+      }
+
+      .treatments,
+      .team,
+      .steps,
+      .location {
+        padding: 68px 0;
+      }
+
+      .treatments-grid-top,
+      .treatments-grid-bottom,
+      .team-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-grid::before {
+        display: none;
+      }
+
+      .treatment-card.horizontal {
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .founder-card {
+        grid-template-columns: 1fr;
+        padding: 26px 22px;
+        gap: 18px;
+      }
+
+      .founder-monogram {
+        width: 82px;
+        height: 82px;
+        border-radius: 20px;
+      }
+
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 24px 20px;
+        gap: 20px;
+      }
+
+      .cta-band-copy {
+        padding: 30px 22px 24px;
+      }
+
+      .cta-media-panel {
+        padding: 26px 22px;
+      }
+
+      .map-slot {
+        padding: 12px 0 0 10px;
+      }
+
+      .map-frame {
+        height: 320px;
+      }
+
+      .map-frame iframe {
+        min-height: 308px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+
+      .wa-tooltip {
+        display: none;
+      }
+
+      .wa-float {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding-inline: 18px;
+      }
+
+      .stats-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-ctas {
+        justify-content: center;
+      }
+
+      .hero-ctas .btn-wa,
+      .location-ctas .btn,
+      .cta-band-actions .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .eye-canvas,
+      .scene-portal-veil {
+        display: none !important;
+      }
+      .hero-eye-zone.is-3d .hero-eye-svg-wrap {
+        opacity: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+  <div class="scene-portal-veil" id="scenePortalVeil" aria-hidden="true"></div>
+  <canvas class="eye-canvas" id="eyeCanvas" aria-hidden="true"></canvas>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-link" aria-label="CENOFT — Centro Oftálmico Tarcízio Dias — Início">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="11" fill="#0E2F4F"/>
+          <path d="M7.5 20C11.1 13.7 15.3 10.6 20 10.6C24.7 10.6 28.9 13.7 32.5 20C28.9 26.3 24.7 29.4 20 29.4C15.3 29.4 11.1 26.3 7.5 20Z" stroke="#FAF8F5" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="20" cy="20" r="5.5" fill="#B4834B"/>
+          <circle cx="20" cy="20" r="2.4" fill="#0E2F4F"/>
+          <circle cx="22" cy="17.9" r="1.1" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-name">CENOFT</span>
+          <span class="brand-sub">Centro Oftálmico Tarcízio Dias</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#especialistas" class="nav-link">Especialistas</a>
+        <a href="#como-funciona" class="nav-link">Como Funciona</a>
+        <a href="#localizacao" class="nav-link">Localização</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20no%20CENOFT."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-wa btn-wa-sm"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.77 14.2c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.14.11-1.84-.12-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/>
+          </svg>
+          Agendar Consulta
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-panel" role="dialog" aria-label="Menu de navegação">
+      <div class="mobile-panel-head">
+        <span class="brand-wordmark">
+          <span class="brand-name" style="font-size:1.25rem;">CENOFT</span>
+          <span class="brand-sub">Desde 1984</span>
+        </span>
+        <button class="mobile-close" id="menuClose" type="button" aria-label="Fechar menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#especialistas">Especialistas</a>
+        <a href="#convenios">Convênios</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <a
+        href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20no%20CENOFT."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-wa"
+        style="width:100%;"
+      >
+        Agendar no WhatsApp
+      </a>
+
+      <div class="mobile-footer">
+        <strong>Av. Presidente Epitácio Pessoa, 1602</strong>
+        <span>Tambauzinho · João Pessoa - PB</span>
+        <a href="tel:+558321071602" style="color:var(--gold-deep);font-weight:600;">(83) 2107-1602</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="topo">
+    <!-- ================= 1. HERO SPLIT ================= -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div class="location-pill">
+              <span class="dot" aria-hidden="true"></span>
+              Tambauzinho · João Pessoa - PB
+            </div>
+
+            <h1 class="hero-title">
+              Sua visão cuidada com <em>precisão</em> e tradição desde 1984.
+            </h1>
+
+            <p class="hero-sub">
+              Consultas, exames diagnósticos e cirurgias oftalmológicas com equipe formada em centros de referência e Residência Médica credenciada pelo MEC.
+            </p>
+
+            <div class="hero-ctas">
+              <a
+                href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20no%20CENOFT."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wa"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.77 14.2c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.14.11-1.84-.12-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/>
+                </svg>
+                Agendar pelo WhatsApp
+              </a>
+
+              <a href="tel:+558321071602" class="btn btn-ghost">
+                Ligar (83) 2107-1602
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-trust">
+              <div class="hero-trust-badge">
+                <span class="hero-trust-dot" aria-hidden="true"></span>
+                <span><strong>Líder em transplante de córnea</strong> na Paraíba</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-wrap reveal">
+            <!-- Purposeful 3D Optical Eye centerpiece -->
+            <div class="hero-eye-zone" id="heroEyeZone">
+              <button
+                type="button"
+                class="hero-eye-trigger"
+                id="heroEyeTrigger"
+                aria-label="Explorar especialidades oftalmológicas — ir para a seção Especialidades"
+              >
+                <span class="hero-eye-svg-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 220 220" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <radialGradient id="scleraGrad" cx="36%" cy="28%" r="70%">
+                        <stop offset="0%" stop-color="#FFFFFF"/>
+                        <stop offset="56%" stop-color="#F7F6F3"/>
+                        <stop offset="84%" stop-color="#E6EBF0"/>
+                        <stop offset="100%" stop-color="#D7D0C5"/>
+                      </radialGradient>
+                      <radialGradient id="irisGrad" cx="44%" cy="42%" r="55%">
+                        <stop offset="0%" stop-color="#3E8EC0"/>
+                        <stop offset="55%" stop-color="#1B5683"/>
+                        <stop offset="88%" stop-color="#0E2F4F"/>
+                        <stop offset="100%" stop-color="#091D31"/>
+                      </radialGradient>
+                      <linearGradient id="goldRimSvg" x1="176" y1="30" x2="110" y2="148" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#DEC4A3" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#DEC4A3" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="110" cy="110" r="88" fill="url(#scleraGrad)" stroke="#0E2F4F" stroke-opacity="0.11" stroke-width="1.5"/>
+                    <circle cx="110" cy="110" r="88" fill="url(#goldRimSvg)"/>
+                    <circle cx="110" cy="110" r="47" fill="url(#irisGrad)" stroke="#0E2F4F" stroke-opacity="0.28" stroke-width="1.5"/>
+                    <circle cx="110" cy="110" r="40" stroke="#DEC4A3" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 4"/>
+                    <circle cx="110" cy="110" r="20" fill="#071522"/>
+                    <ellipse cx="97" cy="96" rx="10" ry="7" transform="rotate(-24 97 96)" fill="#FFFFFF" fill-opacity="0.92"/>
+                    <circle cx="122" cy="121" r="3.4" fill="#A9D6F5" fill-opacity="0.55"/>
+                    <ellipse cx="86" cy="70" rx="22" ry="11" transform="rotate(-28 86 70)" fill="#FFFFFF" fill-opacity="0.5"/>
+                  </svg>
+                </span>
+                <span class="hero-eye-shadow" id="heroEyeShadow" aria-hidden="true"></span>
+                <span class="hero-eye-hint" id="heroEyeHint" aria-hidden="true">
+                  Explorar especialidades
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <!-- Layered institutional photo stage (canonical geometry) -->
+            <div class="hero-stage">
+              <div class="hero-depth-sky" aria-hidden="true"></div>
+              <div class="hero-depth-frame" aria-hidden="true"></div>
+
+              <div class="hero-photo-card has-img-fallback">
+                <img
+                  src="assets/caff4a6f6c.jpg"
+                  alt="Sede institucional do CENOFT — Centro Oftálmico Tarcízio Dias em João Pessoa"
+                  width="1200"
+                  height="675"
+                  onerror="this.closest('.has-img-fallback').classList.add('img-failed')"
+                />
+                <div class="hero-photo-fallback" aria-hidden="true">
+                  <span class="fallback-kicker">Fundado em outubro de 1984</span>
+                  <div class="fallback-title">Centro Oftálmico Tarcízio Dias</div>
+                  <div class="fallback-meta">Av. Presidente Epitácio Pessoa, 1602 · Tambauzinho, João Pessoa - PB</div>
+                </div>
+              </div>
+
+              <div class="hero-floats-bar">
+                <div class="hero-float-exp">
+                  <span class="num">+40</span>
+                  <span class="label">anos de<br />história</span>
+                </div>
+
+                <div class="hero-float-exp">
+                  <span class="num">+28</span>
+                  <span class="label">especialistas<br />formados</span>
+                </div>
+
+                <div class="hero-float-cro">Residência MEC/CNRM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-strip reveal">
+          <div class="strip-item">
+            <div class="strip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15 14"></polyline>
+              </svg>
+            </div>
+            <div>
+              <strong>Pioneirismo no Norte-Nordeste</strong>
+              <span>Precursor em Excimer Laser e referência em córnea.</span>
+            </div>
+          </div>
+
+          <div class="strip-item">
+            <div class="strip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10 12 5 2 10l10 5 10-5Z"></path>
+                <path d="M6 12v5c3 2 9 2 12 0v-5"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Ensino e Residência Médica</strong>
+              <span>Programa credenciado pelo MEC formando médicos desde 1993.</span>
+            </div>
+          </div>
+
+          <div class="strip-item">
+            <div class="strip-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </div>
+            <div>
+              <strong>Resultados Online</strong>
+              <span>Consulte seus exames no <a href="https://www.cenoft.com.br/" target="_blank" rel="noopener noreferrer">portal oficial CENOFT</a>.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ESPECIALIDADES ================= -->
+    <section class="treatments" id="especialidades">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="eyebrow">Especialidades</span>
+            <h2 class="section-title">Cuidado completo,<br />do exame à cirurgia.</h2>
+          </div>
+          <p class="section-lead">
+            Tecnologia diagnóstica de alta precisão, centro cirúrgico especializado e corpo clínico com formação em PNL para atendimento humanizado.
+          </p>
+        </div>
+
+        <div class="treatments-grid-top">
+          <!-- 01 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card-top">
+              <span class="t-num">01</span>
+              <span class="t-tag">Cirurgia</span>
+            </div>
+            <div class="t-visual">
+              <div class="t-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5-9.5-6.5-9.5-6.5Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <h3 class="t-title">Catarata</h3>
+            <p class="t-desc">Facoemulsificação com técnica pioneira na Paraíba, biometria precisa e acompanhamento cirúrgico seguro.</p>
+            <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20avalia%C3%A7%C3%A3o%20para%20catarata." target="_blank" rel="noopener noreferrer" class="t-link">
+              Avaliar catarata
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 02 (featured sky card — canonical rhythm) -->
+          <article class="treatment-card featured reveal">
+            <div class="treatment-card-top">
+              <span class="t-num">02</span>
+              <span class="t-tag">Referência PB</span>
+            </div>
+            <div class="t-visual">
+              <div class="t-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <line x1="12" y1="3" x2="12" y2="5"></line>
+                  <line x1="12" y1="19" x2="12" y2="21"></line>
+                </svg>
+              </div>
+            </div>
+            <h3 class="t-title">Córnea e Transplante</h3>
+            <p class="t-desc">Líder em transplante de córnea na Paraíba, com microscopia especular, paquimetria e topografia no local.</p>
+            <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20c%C3%B3rnea%20e%20transplante." target="_blank" rel="noopener noreferrer" class="t-link">
+              Falar com a equipe
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 03 -->
+          <article class="treatment-card reveal">
+            <div class="treatment-card-top">
+              <span class="t-num">03</span>
+              <span class="t-tag">Excimer Laser</span>
+            </div>
+            <div class="t-visual">
+              <div class="t-visual-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v3"></path>
+                  <path d="m18.4 5.6-2.1 2.1"></path>
+                  <path d="M21 12h-3"></path>
+                  <path d="m5.6 5.6 2.1 2.1"></path>
+                  <path d="M3 12h3"></path>
+                  <circle cx="12" cy="14" r="5"></circle>
+                </svg>
+              </div>
+            </div>
+            <h3 class="t-title">Cirurgia Refrativa</h3>
+            <p class="t-desc">Precursor no Norte-Nordeste com Excimer Laser para correção segura de miopia, hipermetropia e astigmatismo.</p>
+            <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20avaliar%20cirurgia%20refrativa%20a%20laser." target="_blank" rel="noopener noreferrer" class="t-link">
+              Avaliar indicação
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="treatments-grid-bottom">
+          <!-- 04 -->
+          <article class="treatment-card horizontal reveal">
+            <div class="t-visual-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <div class="t-body">
+              <div class="t-meta">
+                <span class="t-num" style="font-size:1.35rem;">04</span>
+                <span class="t-tag">Clínica &amp; Cirúrgica</span>
+              </div>
+              <h3 class="t-title">Retina e Vítreo</h3>
+              <p class="t-desc">OCT, retinografia, fotocoagulação a laser, retinopexia e vitrectomia posterior com subespecialistas.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20consulta%20de%20retina." target="_blank" rel="noopener noreferrer" class="t-link">
+                Agendar consulta de retina
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="treatment-card horizontal reveal">
+            <div class="t-visual-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <div class="t-body">
+              <div class="t-meta">
+                <span class="t-num" style="font-size:1.35rem;">05</span>
+                <span class="t-tag">Preventivo &amp; Controle</span>
+              </div>
+              <h3 class="t-title">Glaucoma, Lentes e Pediatria</h3>
+              <p class="t-desc">Campimetria, curva tensional diária, trabeculectomia, estrabismo, teste do olhinho e adaptação de lentes.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20exame%20oftalmol%C3%B3gico." target="_blank" rel="noopener noreferrer" class="t-link">
+                Consultar horários de exames
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="exams-panel reveal">
+          <div class="exams-panel-head">
+            <h3>Exames diagnósticos no local</h3>
+            <span>Resultados também disponíveis pelo Portal Online</span>
+          </div>
+          <div class="exam-chips">
+            <span class="exam-chip">OCT (Tomografia Óptica)</span>
+            <span class="exam-chip">Microscopia Especular</span>
+            <span class="exam-chip">Paquimetria Ultrassônica</span>
+            <span class="exam-chip">Ceratoscopia (Topografia)</span>
+            <span class="exam-chip">Mapeamento de Retina</span>
+            <span class="exam-chip">Retinografia Colorida e Fluorescente</span>
+            <span class="exam-chip">Campimetria Computadorizada</span>
+            <span class="exam-chip">Biometria</span>
+            <span class="exam-chip">Curva Tensional Diária</span>
+            <span class="exam-chip">Ultrassonografia Ocular</span>
+            <span class="exam-chip">PAM</span>
+            <span class="exam-chip">Teste Ortóptico</span>
+            <span class="exam-chip">Teste do Olhinho</span>
+            <span class="exam-chip">Fotocoagulação a Laser</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. CORPO CLÍNICO & AUTORIDADE ================= -->
+    <section class="team" id="especialistas">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Corpo Clínico</span>
+          <h2 class="section-title">Especialistas que acompanham cada etapa.</h2>
+          <p class="section-lead">
+            Médicos titulados pelo CBO/AMB com formação em instituições de referência e atendimento direto na unidade de João Pessoa.
+          </p>
+        </div>
+
+        <!-- Founder Featured Tilt Card -->
+        <div class="founder-slot perspective-stage reveal">
+          <div class="founder-back-block" aria-hidden="true"></div>
+          <article class="founder-card tilt-card" data-tilt data-tilt-max="4">
+            <div class="tilt-sheen" aria-hidden="true"></div>
+            <div class="founder-monogram" aria-hidden="true">
+              <span>TD</span>
+              <small>Fundador</small>
+            </div>
+            <div class="founder-body">
+              <div class="founder-badges">
+                <span class="badge-founder">Fundador · Desde 1984</span>
+                <span class="crm-pill">CRM 3115</span>
+              </div>
+              <h3 class="founder-name">Dr. Tarcízio José Dias</h3>
+              <p class="founder-creds">UFPB · Residência no CEPOA-RJ · Especialista em Plástica Oculofacial e Uveítes pela USP-SP · Título CBO/AMB.</p>
+              <p class="founder-areas"><strong>Atuação:</strong> Catarata, Retina Clínica e Cirúrgica, Transplante de Córnea e Cirurgia de Glaucoma.</p>
+            </div>
+            <div class="founder-cta-wrap">
+              <a
+                href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20consulta%20com%20o%20Dr.%20Tarc%C3%ADzio%20Jos%C3%A9%20Dias."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Agendar consulta
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6 Specialists (3x2 grid with subtle 3D tilt & alternating sky/sand depth blocks) -->
+        <div class="team-grid">
+          <div class="doctor-slot sky reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar" aria-hidden="true"><span class="avatar-initials">MB</span></div>
+                <div>
+                  <h3 class="doctor-name">Dra. Marília Bezerra Dias</h3>
+                  <span class="crm-pill">CRM 6387</span>
+                </div>
+              </div>
+              <p class="doctor-bio">FMJ-CE · Residência Santa Casa de BH · Fellow em Retina e Vítreo (UFMG) · Título CBO.</p>
+              <p class="doctor-areas"><strong>Atuação:</strong> Retina Clínica, Catarata e Cirurgia Refrativa.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20com%20a%20Dra.%20Mar%C3%ADlia%20Bezerra%20Dias." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com a Dra. Marília
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="doctor-slot sand reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar" aria-hidden="true"><span class="avatar-initials">AC</span></div>
+                <div>
+                  <h3 class="doctor-name">Dra. Ana Carla Montenegro Paiva</h3>
+                  <span class="crm-pill">CRM 3994</span>
+                </div>
+              </div>
+              <p class="doctor-bio">UFPB · Residência Médica no CENOFT · Título CBO.</p>
+              <p class="doctor-areas"><strong>Atuação:</strong> Catarata, Cirurgia Refrativa, Córnea e Doenças Externas.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20com%20a%20Dra.%20Ana%20Carla%20Montenegro%20Paiva." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com a Dra. Ana Carla
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="doctor-slot sky reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar has-img-fallback">
+                  <img
+                    src="assets/19d1895380.jpg"
+                    alt="Dra. Astrid Vasconcelos — Oftalmologista CRM 4656 no CENOFT"
+                    width="140"
+                    height="140"
+                    onerror="this.closest('.has-img-fallback').classList.add('img-failed')"
+                  />
+                  <span class="avatar-monogram-fallback avatar-initials" aria-hidden="true">AV</span>
+                </div>
+                <div>
+                  <h3 class="doctor-name">Dra. Astrid Vasconcelos</h3>
+                  <span class="crm-pill">CRM 4656</span>
+                </div>
+              </div>
+              <p class="doctor-bio">UFPB · Residência Médica no CENOFT · Título CBO.</p>
+              <p class="doctor-areas"><strong>Atuação:</strong> Catarata, Refrativa, Córnea, Estrabismo, Doenças Externas e Lentes.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20com%20a%20Dra.%20Astrid%20Vasconcelos." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com a Dra. Astrid
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="doctor-slot sand reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar" aria-hidden="true"><span class="avatar-initials">ED</span></div>
+                <div>
+                  <h3 class="doctor-name">Dr. Eugênio Dias de Almeida</h3>
+                  <span class="crm-pill">CRM 3722</span>
+                </div>
+              </div>
+              <p class="doctor-bio">UFPB · Residência UFRJ · Coronel Médico da PM-PB · Título CBO/AMB.</p>
+              <p class="doctor-areas"><strong>Atuação:</strong> Catarata, Glaucoma, Estrabismo e Plástica Oculofacial.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20com%20o%20Dr.%20Eug%C3%AAnio%20Dias%20de%20Almeida." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com o Dr. Eugênio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="doctor-slot sky reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar" aria-hidden="true"><span class="avatar-initials">IB</span></div>
+                <div>
+                  <h3 class="doctor-name">Dr. Ian Beltrão</h3>
+                  <span class="crm-pill">CRM 9463</span>
+                </div>
+              </div>
+              <p class="doctor-bio">Corpo clínico em destaque no CENOFT — Centro Oftálmico Tarcízio Dias.</p>
+              <p class="doctor-areas"><strong>Consultas:</strong> Agendamento direto via WhatsApp ou telefone da clínica.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20com%20o%20Dr.%20Ian%20Beltr%C3%A3o." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com o Dr. Ian
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="doctor-slot sand reveal">
+            <div class="doctor-back-block" aria-hidden="true"></div>
+            <article class="doctor-card tilt-card" data-tilt data-tilt-max="5">
+              <div class="tilt-sheen" aria-hidden="true"></div>
+              <div class="doctor-head">
+                <div class="doctor-avatar" aria-hidden="true"><span class="avatar-initials">JL</span></div>
+                <div>
+                  <h3 class="doctor-name">Dr. Juan Carlos Luna</h3>
+                  <span class="crm-pill">CRM 8282</span>
+                </div>
+              </div>
+              <p class="doctor-bio">Corpo clínico em destaque no CENOFT — Centro Oftálmico Tarcízio Dias.</p>
+              <p class="doctor-areas"><strong>Consultas:</strong> Agendamento direto via WhatsApp ou telefone da clínica.</p>
+              <a href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20com%20o%20Dr.%20Juan%20Carlos%20Luna." target="_blank" rel="noopener noreferrer" class="doctor-action">
+                Agendar com o Dr. Juan
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <p class="team-note">Corpo clínico principal publicado no site oficial do CENOFT. Outros profissionais atendem mediante confirmação no agendamento.</p>
+
+        <!-- Canonical Authority Numbers -->
+        <div class="stats-bar reveal">
+          <div class="stat-item">
+            <div class="stat-value"><span data-count="40" data-prefix="+">+40</span></div>
+            <div class="stat-label">Anos de tradição em oftalmologia em João Pessoa</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value"><span data-count="28" data-prefix="+">+28</span></div>
+            <div class="stat-label">Especialistas formados pela Residência Médica</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value"><span data-count="30" data-prefix="+">+30</span></div>
+            <div class="stat-label">Convênios credenciados e atendimento particular</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">MEC</div>
+            <div class="stat-label">Residência credenciada pela CNRM e fellowship</div>
+          </div>
+        </div>
+
+        <!-- Convênios -->
+        <div class="insurers-box reveal" id="convenios">
+          <div class="insurers-head">
+            <div>
+              <h3>Convênios credenciados</h3>
+              <p>Atendimento particular e mais de 30 planos ativos em João Pessoa.</p>
+            </div>
+            <a
+              href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20confirmar%20se%20o%20CENOFT%20atende%20meu%20conv%C3%AAnio."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="insurers-cta"
+            >
+              Confirmar meu convênio →
+            </a>
+          </div>
+
+          <div class="insurers-grid">
+            <span class="insurer-pill">Unimed</span>
+            <span class="insurer-pill">SulAmérica</span>
+            <span class="insurer-pill">Amil</span>
+            <span class="insurer-pill">Bradesco</span>
+            <span class="insurer-pill">Saúde Caixa</span>
+            <span class="insurer-pill">GEAP</span>
+            <span class="insurer-pill">Petrobras</span>
+            <span class="insurer-pill">Golden Cross</span>
+            <span class="insurer-pill">Postal Saúde</span>
+            <span class="insurer-pill">Capesaúde</span>
+            <span class="insurer-pill">Medservice</span>
+            <span class="insurer-pill">Funasa</span>
+            <span class="insurer-pill">Assefaz</span>
+            <span class="insurer-pill">AFRAFEP</span>
+            <span class="insurer-pill">AMBEP</span>
+            <span class="insurer-pill more">+ outros planos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. COMO FUNCIONA ================= -->
+    <section class="steps" id="como-funciona">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Como Funciona</span>
+          <h2 class="section-title">Três passos simples para o seu atendimento.</h2>
+          <p class="section-lead">Sem formulários longos: clareza desde o primeiro contato até os resultados online.</p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-circle">01</div>
+            <h3>Contato direto</h3>
+            <p>Fale pelo WhatsApp ou ligue para (83) 2107-1602 e confirme convênio e horário.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-circle">02</div>
+            <h3>Avaliação completa</h3>
+            <p>Consulta oftalmológica detalhada e exames diagnósticos modernos no mesmo endereço.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-circle">03</div>
+            <h3>Cuidado seguro</h3>
+            <p>Tratamento clínico ou cirúrgico com acompanhamento próximo e acesso aos resultados online.</p>
+          </div>
+        </div>
+
+        <!-- Canonical Editorial CTA Band -->
+        <div class="cta-band reveal">
+          <div class="cta-band-copy">
+            <div class="cta-band-text">
+              <span class="eyebrow" style="margin-bottom:2px;">Agendamento Fácil</span>
+              <h3>Cuide da sua visão com referência em João Pessoa há mais de 40 anos.</h3>
+              <p>Atendimento particular e por convênios na Av. Presidente Epitácio Pessoa, 1602.</p>
+            </div>
+            <div class="cta-band-actions">
+              <a
+                href="https://wa.me/558321071602?text=Ol%C3%A1!%20Quero%20agendar%20minha%20consulta%20no%20CENOFT."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wa"
+              >
+                Agendar pelo WhatsApp
+              </a>
+              <a href="tel:+558321071602" class="btn btn-outline">
+                Ligar (83) 2107-1602
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-band-media">
+            <div class="cta-media-panel">
+              <small>Centro Oftálmico Tarcízio Dias · Desde 1984</small>
+              <strong>Tradição clínica, tecnologia diagnóstica e ensino reconhecido pelo MEC.</strong>
+              <p>Portal de Resultados Online disponível por CPF e senha no site oficial cenoft.com.br.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. LOCALIZAÇÃO 50/50 ================= -->
+    <section class="location" id="localizacao">
+      <div class="container">
+        <div class="location-grid">
+          <div class="reveal">
+            <span class="eyebrow">Localização</span>
+            <h2 class="section-title">Na Av. Epitácio Pessoa,<br />em João Pessoa.</h2>
+            <p class="section-lead">Fácil acesso em Tambauzinho, com estrutura completa para consultas, exames e cirurgias.</p>
+
+            <div class="location-list">
+              <div class="loc-item">
+                <div class="loc-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <small>Endereço</small>
+                  <strong>Av. Presidente Epitácio Pessoa, 1602<br />Tambauzinho, João Pessoa - PB</strong>
+                </div>
+              </div>
+
+              <div class="loc-item">
+                <div class="loc-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <small>Telefone / WhatsApp</small>
+                  <a href="https://wa.me/558321071602" target="_blank" rel="noopener noreferrer">(83) 2107-1602</a>
+                </div>
+              </div>
+
+              <div class="loc-item">
+                <div class="loc-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <small>Horários</small>
+                  <strong>Seg–Qui: 07h às 19h · Sex: 07h às 18h<br />Sábado: 07h às 17h</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-ctas">
+              <a
+                href="https://wa.me/558321071602?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20no%20CENOFT."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wa"
+              >
+                Chamar no WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Av.%20Presidente%20Epit%C3%A1cio%20Pessoa%2C%201602%2C%20Tambauzinho%2C%20Jo%C3%A3o%20Pessoa%20-%20PB"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Ver no Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="map-slot reveal">
+            <div class="map-back-block" aria-hidden="true"></div>
+            <div class="map-frame">
+              <iframe
+                title="Mapa do CENOFT — Centro Oftálmico Tarcízio Dias em João Pessoa - PB"
+                src="https://maps.google.com/maps?q=Av.%20Presidente%20Epit%C3%A1cio%20Pessoa%2C%201602%2C%20Tambauzinho%2C%20Jo%C3%A3o%20Pessoa%20-%20PB&t=m&z=16&output=embed"
+                width="100%"
+                height="100%"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#topo" class="footer-brand" aria-label="CENOFT — Voltar ao topo">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="11" fill="#1B4268" stroke="#DEC4A3" stroke-opacity="0.35"/>
+              <path d="M7.5 20C11.1 13.7 15.3 10.6 20 10.6C24.7 10.6 28.9 13.7 32.5 20C28.9 26.3 24.7 29.4 20 29.4C15.3 29.4 11.1 26.3 7.5 20Z" stroke="#FAF8F5" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="20" cy="20" r="5.5" fill="#B4834B"/>
+              <circle cx="20" cy="20" r="2.4" fill="#0E2F4F"/>
+              <circle cx="22" cy="17.9" r="1.1" fill="#FFFFFF"/>
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-name">CENOFT</span>
+              <span class="brand-sub">Centro Oftálmico Tarcízio Dias</span>
+            </span>
+          </a>
+          <p class="footer-about">
+            Consultas, exames diagnósticos, cirurgias oftalmológicas e Residência Médica credenciada pelo MEC em João Pessoa desde 1984.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navegação</div>
+          <ul class="footer-links">
+            <li><a href="#especialidades">Especialidades e Exames</a></li>
+            <li><a href="#especialistas">Corpo Clínico</a></li>
+            <li><a href="#convenios">Convênios</a></li>
+            <li><a href="#localizacao">Localização</a></li>
+            <li><a href="https://www.cenoft.com.br/" target="_blank" rel="noopener noreferrer">Resultados Online</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contato</div>
+          <ul class="footer-contact-list">
+            <li>Av. Presidente Epitácio Pessoa, 1602<br />Tambauzinho, João Pessoa - PB</li>
+            <li><a href="https://wa.me/558321071602" target="_blank" rel="noopener noreferrer">WhatsApp: (83) 2107-1602</a></li>
+            <li><a href="tel:+558321071602">Telefone: (83) 2107-1602</a></li>
+            <li><a href="mailto:cenoft@hotmail.com">cenoft@hotmail.com</a></li>
+            <li><a href="https://www.cenoft.com.br/" target="_blank" rel="noopener noreferrer">cenoft.com.br</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Protótipo demonstrativo criado por Victor Siqueira — Base Sites · CNPJ 64.141.313/0001-42 · Uso exclusivo para avaliação</span>
+        <span>Tambauzinho · João Pessoa - PB</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a
+    href="https://wa.me/558321071602?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta%20no%20CENOFT."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Falar no WhatsApp com o CENOFT"
+  >
+    <span class="wa-tooltip">Falar no WhatsApp</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.77 14.2c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.14.11-1.84-.12-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.15.2-.3.4-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/>
+    </svg>
+  </a>
+
+  <!-- Libraries: Three.js (r128 UMD) + Lenis + GSAP ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const header = document.getElementById('siteHeader');
+      const progressBar = document.getElementById('progressBar');
+      const menuToggle = document.getElementById('menuToggle');
+      const menuClose = document.getElementById('menuClose');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const heroSection = document.querySelector('.hero');
+      const specialtiesSection = document.getElementById('especialidades');
+      const eyeZone = document.getElementById('heroEyeZone');
+      const eyeTrigger = document.getElementById('heroEyeTrigger');
+      const eyeShadow = document.getElementById('heroEyeShadow');
+      const eyeHint = document.getElementById('heroEyeHint');
+      const eyeCanvas = document.getElementById('eyeCanvas');
+      const portalVeil = document.getElementById('scenePortalVeil');
+
+      const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const reducedMotion = reducedMotionQuery.matches;
+      const finePointer = window.matchMedia('(pointer: fine)').matches;
+      const desktopViewportQuery = window.matchMedia('(min-width: 781px)');
+
+      let lenisInstance = null;
+      let eyeController = null;
+
+      // Sticky header elevation + progress bar
+      const updateScrollUI = () => {
+        const y = window.scrollY || document.documentElement.scrollTop;
+        header.classList.toggle('scrolled', y > 24);
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        progressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, y / maxScroll))})`;
+      };
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      // Mobile drawer
+      const setDrawer = (open) => {
+        mobileDrawer.classList.toggle('open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        menuToggle.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      };
+      menuToggle.addEventListener('click', () => setDrawer(true));
+      menuClose.addEventListener('click', () => setDrawer(false));
+      mobileDrawer.addEventListener('click', (e) => { if (e.target === mobileDrawer) setDrawer(false); });
+      mobileDrawer.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setDrawer(false)));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mobileDrawer.classList.contains('open')) setDrawer(false);
+      });
+
+      // Purposeful subtle 3D tilt exclusively on specialist team cards
+      if (finePointer && !reducedMotion) {
+        document.querySelectorAll('.tilt-card[data-tilt]').forEach((card) => {
+          const maxTilt = parseFloat(card.getAttribute('data-tilt-max') || '5');
+          let rafId = null;
+
+          const handleMove = (e) => {
+            if (!desktopViewportQuery.matches) return;
+            const rect = card.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width;
+            const py = (e.clientY - rect.top) / rect.height;
+            const rx = (0.5 - py) * maxTilt * 2;
+            const ry = (px - 0.5) * maxTilt * 2;
+
+            card.classList.add('tilting');
+            card.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+            card.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+
+            if (rafId) cancelAnimationFrame(rafId);
+            rafId = requestAnimationFrame(() => {
+              card.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateZ(0)`;
+            });
+          };
+
+          const handleLeave = () => {
+            if (rafId) cancelAnimationFrame(rafId);
+            card.classList.remove('tilting');
+            card.style.transform = 'rotateX(0deg) rotateY(0deg) translateZ(0)';
+          };
+
+          card.addEventListener('pointermove', handleMove);
+          card.addEventListener('pointerleave', handleLeave);
+        });
+      }
+
+      // Smooth scrolling helper
+      const scrollToTarget = (selector, duration = 1.1) => {
+        const target = document.querySelector(selector);
+        if (!target) return;
+        if (lenisInstance && !reducedMotion) {
+          lenisInstance.scrollTo(target, { offset: -74, duration });
+        } else {
+          const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 74);
+          window.scrollTo({ top, behavior: reducedMotion ? 'auto' : 'smooth' });
+        }
+      };
+
+      // Lenis smooth scroll + GSAP integration
+      if (!reducedMotion && typeof window.Lenis === 'function') {
+        lenisInstance = new window.Lenis({
+          duration: 1.05,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          smoothWheel: true
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener('click', (e) => {
+            const id = anchor.getAttribute('href');
+            if (!id || id === '#' || !document.querySelector(id)) return;
+            e.preventDefault();
+            scrollToTarget(id, 1.05);
+          });
+        });
+
+        if (window.gsap && window.ScrollTrigger) {
+          window.gsap.registerPlugin(window.ScrollTrigger);
+          lenisInstance.on('scroll', () => {
+            window.ScrollTrigger.update();
+            updateScrollUI();
+          });
+          window.gsap.ticker.add((time) => lenisInstance.raf(time * 1000));
+          window.gsap.ticker.lagSmoothing(0);
+        } else {
+          const raf = (time) => { lenisInstance.raf(time); requestAnimationFrame(raf); };
+          requestAnimationFrame(raf);
+        }
+      }
+
+      // Click on hero 3D optical eye enters Especialidades smoothly
+      if (eyeTrigger && specialtiesSection) {
+        eyeTrigger.addEventListener('click', () => {
+          if (eyeController) eyeController.pulse();
+          scrollToTarget('#especialidades', 1.3);
+        });
+      }
+
+      // ================= PROCEDURAL 3D OPTICAL EYE (Three.js, canonical champagne-navy lighting) =================
+      const initHeroEye3D = () => {
+        if (!eyeZone || !eyeTrigger || !eyeCanvas || !heroSection || !specialtiesSection) return null;
+        if (reducedMotion || !desktopViewportQuery.matches || typeof window.THREE !== 'object') return null;
+
+        const THREE = window.THREE;
+        let renderer = null;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas: eyeCanvas, alpha: true, antialias: true, powerPreference: 'default' });
+        } catch (_err) {
+          return null;
+        }
+        if (!renderer || !renderer.getContext()) return null;
+
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(window.innerWidth, window.innerHeight, false);
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 0.98;
+        renderer.outputEncoding = THREE.sRGBEncoding;
+
+        const scene = new THREE.Scene();
+        const fovDeg = 34;
+        const camZ = 6.2;
+        const camera = new THREE.PerspectiveCamera(fovDeg, window.innerWidth / window.innerHeight, 0.1, 40);
+        camera.position.set(0, 0, camZ);
+
+        // Bake warm studio softbox reflections (champagne rim + cool sky fill)
+        try {
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          pmrem.compileEquirectangularShader();
+          const envScene = new THREE.Scene();
+          envScene.background = new THREE.Color(0xa6b6c6);
+          const addPanel = (color, w, h, pos) => {
+            const geo = new THREE.PlaneGeometry(w, h);
+            const mat = new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide });
+            const mesh = new THREE.Mesh(geo, mat);
+            mesh.position.set(pos[0], pos[1], pos[2]);
+            mesh.lookAt(0, 0, 0);
+            envScene.add(mesh);
+            return { geo, mat };
+          };
+          const disposables = [
+            addPanel(0xffffff, 3.8, 6.8, [3.8, 5.2, 4.8]),
+            addPanel(0xffffff, 1.3, 7.6, [1.3, 3.8, 5.8]),
+            addPanel(0x526f88, 9.0, 6.0, [-5.8, -0.4, 2.2]),
+            addPanel(0xc89e6b, 5.6, 5.6, [4.6, 1.8, -4.8]),
+            addPanel(0xdccdb8, 8.0, 3.0, [0, -4.6, 3.0])
+          ];
+          const envRT = pmrem.fromScene(envScene, 0.022);
+          scene.environment = envRT.texture;
+          disposables.forEach((d) => { d.geo.dispose(); d.mat.dispose(); });
+          pmrem.dispose();
+        } catch (_err) {
+          scene.environment = null;
+        }
+
+        scene.add(new THREE.AmbientLight(0xf3eee6, 0.16));
+        scene.add(new THREE.HemisphereLight(0xf4f9fd, 0xb6a38c, 0.46));
+
+        const keyLight = new THREE.DirectionalLight(0xfffdf8, 1.24);
+        keyLight.position.set(4.2, 6.5, 5.1);
+        scene.add(keyLight);
+
+        const skyFill = new THREE.DirectionalLight(0x90b9d4, 0.56);
+        skyFill.position.set(-5.2, 1.2, 3.6);
+        scene.add(skyFill);
+
+        const goldRim = new THREE.DirectionalLight(0xd9ac76, 1.05);
+        goldRim.position.set(3.2, 2.8, -5.2);
+        scene.add(goldRim);
+
+        const hoverGlintLight = new THREE.PointLight(0xffffff, 0, 9.0, 2);
+        hoverGlintLight.position.set(-2.4, 1.6, 3.2);
+        scene.add(hoverGlintLight);
+
+        // Procedural sapphire iris texture
+        const createIrisTexture = () => {
+          const size = 512;
+          const c = document.createElement('canvas');
+          c.width = size;
+          c.height = size;
+          const ctx = c.getContext('2d');
+          const cx = size / 2;
+          const cy = size / 2;
+          const r = size / 2;
+
+          const bg = ctx.createRadialGradient(cx, cy, r * 0.22, cx, cy, r);
+          bg.addColorStop(0.0, '#071422');
+          bg.addColorStop(0.36, '#071422');
+          bg.addColorStop(0.39, '#123A5C');
+          bg.addColorStop(0.55, '#2A78AE');
+          bg.addColorStop(0.76, '#1B5683');
+          bg.addColorStop(0.91, '#0E2F4F');
+          bg.addColorStop(1.0, '#091D31');
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, size, size);
+
+          ctx.save();
+          ctx.translate(cx, cy);
+          for (let i = 0; i < 180; i++) {
+            const angle = (i / 180) * Math.PI * 2;
+            const inner = r * (0.40 + (i % 5) * 0.01);
+            const outer = r * (0.86 - (i % 3) * 0.03);
+            ctx.beginPath();
+            ctx.moveTo(Math.cos(angle) * inner, Math.sin(angle) * inner);
+            ctx.lineTo(Math.cos(angle + 0.012) * outer, Math.sin(angle + 0.012) * outer);
+            ctx.strokeStyle = i % 3 === 0 ? 'rgba(222, 196, 163, 0.26)' : (i % 2 === 0 ? 'rgba(130, 198, 240, 0.30)' : 'rgba(14, 47, 79, 0.3)');
+            ctx.lineWidth = i % 4 === 0 ? 1.8 : 1.0;
+            ctx.stroke();
+          }
+
+          ctx.beginPath();
+          ctx.arc(0, 0, r * 0.56, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(222, 196, 163, 0.32)';
+          ctx.lineWidth = 2.0;
+          ctx.stroke();
+
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
+          ctx.beginPath();
+          ctx.ellipse(-r * 0.16, -r * 0.16, r * 0.085, r * 0.055, -0.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = 'rgba(169, 214, 245, 0.45)';
+          ctx.beginPath();
+          ctx.arc(r * 0.14, r * 0.14, r * 0.028, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+
+          const tex = new THREE.CanvasTexture(c);
+          tex.encoding = THREE.sRGBEncoding;
+          tex.anisotropy = 4;
+          return tex;
+        };
+
+        const eyeGroup = new THREE.Group();
+
+        // Pearlescent porcelain sclera with anterior circular aperture (radius 0.50 @ z=0.808)
+        const apertureTheta = Math.asin(0.50 / 0.95);
+        const scleraGeo = new THREE.SphereGeometry(0.95, 64, 48, 0, Math.PI * 2, apertureTheta, Math.PI - apertureTheta);
+        scleraGeo.rotateX(Math.PI / 2);
+        const scleraMat = new THREE.MeshPhysicalMaterial({
+          color: 0xf6f3ee,
+          metalness: 0.03,
+          roughness: 0.19,
+          clearcoat: 0.85,
+          clearcoatRoughness: 0.06,
+          side: THREE.DoubleSide,
+          envMapIntensity: scene.environment ? 1.0 : 0.0
+        });
+        eyeGroup.add(new THREE.Mesh(scleraGeo, scleraMat));
+
+        const irisTex = createIrisTexture();
+        const irisMat = new THREE.MeshStandardMaterial({
+          map: irisTex,
+          emissive: new THREE.Color(0xffffff),
+          emissiveMap: irisTex,
+          emissiveIntensity: 0.22,
+          roughness: 0.32,
+          metalness: 0.12
+        });
+        const irisMesh = new THREE.Mesh(new THREE.CircleGeometry(0.506, 64), irisMat);
+        irisMesh.position.z = 0.802;
+        eyeGroup.add(irisMesh);
+
+        // Beveled champagne-navy limbal bezel
+        const bezelMat = new THREE.MeshPhysicalMaterial({
+          color: 0x0e2f4f,
+          metalness: 0.32,
+          roughness: 0.24,
+          clearcoat: 0.9
+        });
+        const bezelMesh = new THREE.Mesh(new THREE.TorusGeometry(0.502, 0.028, 20, 72), bezelMat);
+        bezelMesh.position.z = 0.810;
+        eyeGroup.add(bezelMesh);
+
+        // Thin brushed-gold accent collar on outer rim
+        const goldRingMat = new THREE.MeshStandardMaterial({
+          color: 0xc89e6b,
+          metalness: 0.72,
+          roughness: 0.28
+        });
+        const goldRing = new THREE.Mesh(new THREE.TorusGeometry(0.526, 0.008, 12, 72), goldRingMat);
+        goldRing.position.z = 0.806;
+        eyeGroup.add(goldRing);
+
+        // Convex glass cornea dome
+        const corneaGeo = new THREE.SphereGeometry(0.515, 48, 32, 0, Math.PI * 2, 0, Math.PI * 0.42);
+        corneaGeo.rotateX(Math.PI / 2);
+        const corneaMat = new THREE.MeshPhysicalMaterial({
+          color: 0xe8f5fb,
+          transparent: true,
+          opacity: 0.28,
+          metalness: 0.0,
+          roughness: 0.03,
+          clearcoat: 1.0,
+          clearcoatRoughness: 0.02,
+          reflectivity: 1.0,
+          depthWrite: false,
+          envMapIntensity: scene.environment ? 1.45 : 0.0
+        });
+        const corneaMesh = new THREE.Mesh(corneaGeo, corneaMat);
+        corneaMesh.position.z = 0.736;
+        corneaMesh.scale.set(1, 1, 0.58);
+        eyeGroup.add(corneaMesh);
+
+        scene.add(eyeGroup);
+
+        // Soft studio contact shadow underneath sphere
+        const sc = document.createElement('canvas');
+        sc.width = 128; sc.height = 128;
+        const sctx = sc.getContext('2d');
+        const sg = sctx.createRadialGradient(64, 64, 4, 64, 64, 62);
+        sg.addColorStop(0, 'rgba(14, 47, 79, 0.22)');
+        sg.addColorStop(0.5, 'rgba(14, 47, 79, 0.08)');
+        sg.addColorStop(1, 'rgba(14, 47, 79, 0)');
+        sctx.fillStyle = sg;
+        sctx.fillRect(0, 0, 128, 128);
+        const shadowMat = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false, opacity: 0.9 });
+        const shadowMesh = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), shadowMat);
+        shadowMesh.renderOrder = -1;
+        scene.add(shadowMesh);
+
+        const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v);
+        const smoothstep = (e0, e1, x) => {
+          const t = clamp((x - e0) / (e1 - e0), 0, 1);
+          return t * t * (3 - 2 * t);
+        };
+        const tanHalfFov = Math.tan(THREE.MathUtils.degToRad(fovDeg * 0.5));
+        const eyeDiameter = 1.92;
+
+        const state = {
+          active: true, scrollProgress: 0, pointerX: 0, pointerY: 0, smoothPX: 0, smoothPY: 0,
+          isHovered: false, hoverSpinY: 0, spinGoalY: 0, spinTween: null,
+          hoverScale: 1, hoverLift: 0, hoverGlint: 0, clickPulse: 0,
+          scaleTween: null, glintTween: null, lastTime: performance.now(), rafId: null,
+          visible: false, revealed: false
+        };
+
+        const kill = (tw) => { if (tw && typeof tw.kill === 'function') tw.kill(); };
+        const resetHover = (instant = false) => {
+          state.isHovered = false;
+          eyeZone.classList.remove('is-hovered');
+          kill(state.scaleTween); kill(state.glintTween);
+          if (instant || !window.gsap) {
+            if (instant) { state.hoverScale = 1; state.hoverLift = 0; state.hoverGlint = 0; }
+            return;
+          }
+          state.scaleTween = window.gsap.to(state, { hoverScale: 1, hoverLift: 0, duration: 0.52, ease: 'power3.out' });
+          state.glintTween = window.gsap.to(state, { hoverGlint: 0, duration: 0.45, ease: 'power2.out' });
+        };
+
+        eyeTrigger.addEventListener('pointerenter', (e) => {
+          if (e && e.pointerType === 'touch') return;
+          if (!state.active || !desktopViewportQuery.matches || reducedMotionQuery.matches || state.scrollProgress > 0.35) return;
+          state.isHovered = true;
+          eyeZone.classList.add('is-hovered');
+          kill(state.scaleTween); kill(state.glintTween);
+          if (window.gsap) {
+            const spinActive = state.spinTween && state.spinTween.isActive();
+            if (!spinActive || (state.spinGoalY - state.hoverSpinY) < Math.PI * 0.55) {
+              state.spinGoalY += Math.PI * 2;
+              kill(state.spinTween);
+              state.spinTween = window.gsap.to(state, {
+                hoverSpinY: state.spinGoalY, duration: 1.12, ease: 'power2.inOut',
+                onComplete: () => { state.spinTween = null; }
+              });
+            }
+            state.scaleTween = window.gsap.to(state, { hoverScale: 1.075, hoverLift: 1.0, duration: 0.42, ease: 'power3.out' });
+            state.hoverGlint = 0;
+            state.glintTween = window.gsap.to(state, { hoverGlint: 1, duration: 0.98, ease: 'power2.inOut' });
+          } else {
+            state.spinGoalY += Math.PI * 2;
+          }
+        });
+        eyeTrigger.addEventListener('pointerleave', (e) => { if (e && e.pointerType === 'touch') return; resetHover(false); });
+
+        window.addEventListener('pointermove', (e) => {
+          if (!state.active || state.scrollProgress > 0.65) return;
+          state.pointerX = clamp((e.clientX / window.innerWidth) * 2 - 1, -1, 1);
+          state.pointerY = clamp((e.clientY / window.innerHeight) * 2 - 1, -1, 1);
+        }, { passive: true });
+        document.addEventListener('pointerleave', () => { state.pointerX = 0; state.pointerY = 0; });
+
+        window.addEventListener('resize', () => {
+          const w = window.innerWidth, h = window.innerHeight;
+          const run = desktopViewportQuery.matches && !reducedMotionQuery.matches;
+          if (!run) {
+            state.active = false; resetHover(true);
+            eyeZone.classList.remove('is-3d');
+            eyeCanvas.style.visibility = 'hidden'; eyeCanvas.style.opacity = '0';
+            if (portalVeil) { portalVeil.style.visibility = 'hidden'; portalVeil.style.opacity = '0'; }
+            if (eyeShadow) eyeShadow.style.opacity = '';
+            if (eyeHint) eyeHint.style.opacity = '';
+            return;
+          }
+          state.active = true;
+          camera.aspect = w / h; camera.updateProjectionMatrix();
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.setSize(w, h, false);
+          if (state.revealed) eyeZone.classList.add('is-3d');
+        });
+
+        const computeScrollProgress = () => {
+          const heroRect = heroSection.getBoundingClientRect();
+          const specRect = specialtiesSection.getBoundingClientRect();
+          const startY = heroRect.top - 82;
+          const endY = specRect.top - window.innerHeight * 0.28;
+          return clamp(-startY / Math.max(180, endY - startY), 0, 1);
+        };
+
+        let targetScroll = computeScrollProgress();
+        if (window.gsap && window.ScrollTrigger) {
+          window.ScrollTrigger.create({
+            trigger: heroSection, start: 'top 82px',
+            endTrigger: specialtiesSection, end: 'top 28%', scrub: 0.55,
+            onUpdate: (self) => { targetScroll = self.progress; },
+            onRefresh: (self) => { targetScroll = self.progress; }
+          });
+        } else {
+          window.addEventListener('scroll', () => { targetScroll = computeScrollProgress(); }, { passive: true });
+        }
+
+        eyeCanvas.addEventListener('webglcontextlost', (e) => {
+          e.preventDefault(); state.active = false;
+          if (state.rafId) cancelAnimationFrame(state.rafId);
+          eyeZone.classList.remove('is-3d');
+          eyeCanvas.style.visibility = 'hidden'; eyeCanvas.style.opacity = '0';
+          if (portalVeil) { portalVeil.style.visibility = 'hidden'; portalVeil.style.opacity = '0'; }
+        });
+
+        const renderFrame = (now) => {
+          state.rafId = requestAnimationFrame(renderFrame);
+          if (!state.active) return;
+
+          const dt = Math.min(0.05, Math.max(0.001, (now - state.lastTime) * 0.001));
+          state.lastTime = now;
+          state.scrollProgress += (targetScroll - state.scrollProgress) * Math.min(1, dt * 8.5);
+          state.smoothPX += (state.pointerX - state.smoothPX) * Math.min(1, dt * 4.8);
+          state.smoothPY += (state.pointerY - state.smoothPY) * Math.min(1, dt * 4.8);
+          if (state.clickPulse > 0.001) state.clickPulse = Math.max(0, state.clickPulse - dt * 1.9);
+
+          if (!window.gsap) {
+            state.hoverSpinY += (state.spinGoalY - state.hoverSpinY) * Math.min(1, dt * 4.2);
+            state.hoverScale += ((state.isHovered ? 1.075 : 1) - state.hoverScale) * Math.min(1, dt * 6.5);
+            state.hoverLift += ((state.isHovered ? 1 : 0) - state.hoverLift) * Math.min(1, dt * 6.0);
+          }
+
+          const p = clamp(state.scrollProgress, 0, 1);
+          if (state.isHovered && p > 0.35) resetHover(false);
+
+          if (p >= 0.992) {
+            if (state.visible) {
+              eyeCanvas.style.visibility = 'hidden'; eyeCanvas.style.opacity = '0';
+              if (portalVeil) { portalVeil.style.visibility = 'hidden'; portalVeil.style.opacity = '0'; }
+              state.visible = false;
+            }
+            return;
+          }
+
+          const vw = window.innerWidth, vh = window.innerHeight;
+          const rect = eyeTrigger.getBoundingClientRect();
+          const anchorX = rect.left + rect.width * 0.5;
+          const anchorY = rect.top + rect.height * 0.44;
+          const basePx = Math.min(rect.height * 0.72, rect.width * 0.66, 200);
+
+          const pMove = smoothstep(0.0, 0.72, p);
+          const pZoom = Math.pow(p, 1.32);
+          const pFade = smoothstep(0.68, 0.985, p);
+
+          const hoverFactor = 1 - pMove;
+          const floatBob = Math.sin(now * 0.00125) * 7.0 * hoverFactor;
+          const liftPx = -state.hoverLift * 5.8 * hoverFactor;
+          const sx = anchorX + (vw * 0.5 - anchorX) * pMove + state.smoothPX * 8.5 * hoverFactor;
+          const sy = anchorY + (vh * 0.49 - anchorY) * pMove + floatBob + liftPx + state.smoothPY * 5.5 * hoverFactor;
+
+          const pulse = 1 + Math.sin(state.clickPulse * Math.PI) * 0.08;
+          const zoomTargetPx = Math.min(vw * 0.84, vh * 0.90);
+          const desiredPx = (basePx + (zoomTargetPx - basePx) * pZoom) * pulse;
+          const dist = Math.max(2.1, (eyeDiameter * vh) / (2 * Math.max(40, desiredPx) * tanHalfFov));
+          const visH = 2 * dist * tanHalfFov;
+          const visW = visH * (vw / vh);
+
+          eyeGroup.position.set((sx / vw - 0.5) * visW, (0.5 - sy / vh) * visH, camZ - dist);
+          eyeGroup.scale.setScalar(1 + (state.hoverScale - 1) * hoverFactor);
+
+          const idleYaw = Math.sin(now * 0.00065) * 0.16;
+          const idlePitch = Math.sin(now * 0.0009) * 0.07;
+          const gazeYaw = idleYaw + state.hoverSpinY + state.smoothPX * 0.42;
+          const gazePitch = idlePitch + state.smoothPY * 0.28;
+          const yawDelta = Math.atan2(Math.sin(0 - gazeYaw), Math.cos(0 - gazeYaw));
+          eyeGroup.rotation.set(gazePitch * (1 - pMove), gazeYaw + yawDelta * pMove, state.smoothPX * -0.04 * (1 - pMove));
+
+          const glintWave = Math.sin(clamp(state.hoverGlint, 0, 1) * Math.PI) * hoverFactor;
+          hoverGlintLight.position.set(eyeGroup.position.x + (-2.6 + state.hoverGlint * 5.2), eyeGroup.position.y + 1.4, eyeGroup.position.z + 2.5);
+          hoverGlintLight.intensity = glintWave * 1.15;
+
+          const baseDist = Math.max(2.1, (eyeDiameter * vh) / (2 * Math.max(40, basePx) * tanHalfFov));
+          const baseVisH = 2 * baseDist * tanHalfFov;
+          const baseVisW = baseVisH * (vw / vh);
+          const shadowFade = clamp(1 - smoothstep(0.0, 0.24, p), 0, 1);
+          const bobNorm = (floatBob / 7.0 + 1) * 0.5;
+          const sScale = clamp(1.05 - (1 - bobNorm) * 0.1 + state.hoverLift * 0.1, 0.88, 1.22);
+          shadowMesh.visible = shadowFade > 0.01;
+          if (shadowMesh.visible) {
+            shadowMesh.position.set((sx / vw - 0.5) * baseVisW, (0.5 - anchorY / vh) * baseVisH - eyeDiameter * 0.56, camZ - baseDist);
+            shadowMesh.scale.set(1.42 * sScale, 0.30 * sScale, 1);
+            shadowMat.opacity = shadowFade * (0.72 + 0.18 * (1 - bobNorm));
+          }
+
+          renderer.render(scene, camera);
+
+          if (!state.revealed) { state.revealed = true; eyeZone.classList.add('is-3d'); }
+          const canvasOpacity = clamp(1 - pFade, 0, 1);
+          eyeCanvas.style.visibility = canvasOpacity > 0.005 ? 'visible' : 'hidden';
+          eyeCanvas.style.opacity = canvasOpacity.toFixed(3);
+          state.visible = canvasOpacity > 0.005;
+
+          if (eyeHint) eyeHint.style.opacity = clamp(1 - p * 4.5, 0, 1).toFixed(3);
+          if (portalVeil) {
+            const veilAlpha = Math.sin(smoothstep(0.22, 0.96, p) * Math.PI) * 0.68;
+            portalVeil.style.visibility = veilAlpha > 0.01 ? 'visible' : 'hidden';
+            portalVeil.style.opacity = veilAlpha.toFixed(3);
+          }
+        };
+
+        state.rafId = requestAnimationFrame(renderFrame);
+        return { pulse: () => { state.clickPulse = 1; } };
+      };
+
+      eyeController = initHeroEye3D();
+
+      // GSAP reveal & animated numeric counters
+      if (!reducedMotion && window.gsap && window.ScrollTrigger) {
+        window.gsap.registerPlugin(window.ScrollTrigger);
+
+        window.gsap.utils.toArray('.reveal').forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.92) return;
+          window.gsap.fromTo(el, { y: 20 }, {
+            y: 0, duration: 0.7, ease: 'power2.out', clearProps: 'transform',
+            scrollTrigger: { trigger: el, start: 'top 92%', once: true }
+          });
+        });
+
+        window.gsap.utils.toArray('[data-count]').forEach((el) => {
+          const target = parseFloat(el.getAttribute('data-count'));
+          const prefix = el.getAttribute('data-prefix') || '';
+          const state = { val: 0 };
+          window.ScrollTrigger.create({
+            trigger: el, start: 'top 90%', once: true,
+            onEnter: () => {
+              window.gsap.to(state, {
+                val: target, duration: 0.85, ease: 'power2.out',
+                onUpdate: () => { el.textContent = `${prefix}${Math.round(state.val)}`; },
+                onComplete: () => { el.textContent = `${prefix}${target}`; }
+              });
+            }
+          });
+        });
+
+        window.addEventListener('load', () => window.ScrollTrigger.refresh());
+      }
+    });
+  </script>
+</body>
+</html>
